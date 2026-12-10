@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AguaClara | Cortes de agua en tu zona</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="marca" href="#zona">AguaClara</a>
+  <nav>
+    <a href="#zona">Mi zona</a>
+    <a href="#puntos">Puntos</a>
+    <a href="#avisos">Avisos</a>
+    <a href="#ayuda">Ayuda</a>
+  </nav>
+</header>
+<main>
+  <section id="zona">
+    <h1>¿Hay corte de agua en tu zona?</h1>
+    <label for="selZona">Elige tu zona</label>
+    <select id="selZona"></select>
+    <div id="estado" aria-live="polite"></div>
+  </section>
+  <section id="puntos">
+    <h2>Puntos de abastecimiento</h2>
+    <ul id="listaPuntos"></ul>
+  </section>
+  <section id="avisos">
+    <h2>Avisos</h2>
+    <ul id="listaAvisos"></ul>
+  </section>
+  <section id="ayuda">
+    <h2>Ayuda</h2>
+    <p>Elige tu zona, revisa la hora estimada y ve a un punto que figure abierto.</p>
+    <p>Este es un prototipo académico con datos de ejemplo. No son avisos reales.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
